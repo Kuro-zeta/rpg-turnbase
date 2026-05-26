@@ -1,0 +1,6 @@
+{
+  "name": "RuneForge RPG",
+  "description": "RuneForge is an epic 2D turn-based fantasy RPG with pixel art, a deep weapon crafting system, moral storylines, global real-time turn-based multiplayer, clans, and leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

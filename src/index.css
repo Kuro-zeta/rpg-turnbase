@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bento-dark: #09090b;
+  --color-bento-card: #121214;
+  --color-bento-card-light: #16161a;
+  --color-bento-gold: #ffd700;
+  --color-bento-gold-hover: #f0c800;
+  --font-sans: "Inter", "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+body {
+  background-color: #09090b;
+  color: #e4e4e7;
+  font-family: "Space Grotesk", "Inter", sans-serif;
+}
+
+/* Custom glow effects for premium look */
+.bento-glow-gold {
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.03);
+}
+
+.bento-glow-gold-hover:hover {
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.07);
+}
+
+.image-render-pixel {
+  image-rendering: pixelated;
+}
